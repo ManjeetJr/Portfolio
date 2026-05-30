@@ -1,0 +1,88 @@
+export const PROJECTS = [
+  {
+    id: 1,
+    title: "3D ENDLESS RUNNER",
+    subtitle: "Action · Unreal Engine 5",
+    desc: "A high-octane endless runner forged in Unreal Engine 5. Precision player movement, procedural obstacle systems.",
+    longDesc: "Built from the ground up in UE5. Features custom movement component, dynamic obstacle spawning system, progressive difficulty scaling, and post-process visual effects for speed feedback.",
+    tech: ["Unreal Engine 5", "C++", "Blueprint", "Niagara FX"],
+    role: "Gameplay Programmer",
+    year: "2024-2025",
+    status: "SHIPPED",
+    link: "https://github.com/ManjeetJr/Endless_Running_Game",
+    accentColor: "#00d4ff",
+    gradient: "linear-gradient(135deg, #0a1628 0%, #050508 100%)",
+  },
+  {
+    id: 2,
+    title: "ISLAND MAP MOBILE",
+    subtitle: "3D Environment · Mobile",
+    desc: "A dense, performance-tuned 3D island environment built for mobile hardware — baked lighting, and optimized asset streaming.",
+    longDesc: "Mobile-first 3D environment design. light baking workflow, and texture compression strategies to hit 60fps on mid-range mobile devices.",
+    tech: ["Unreal Engine", "Mobile Opt.", "Level Design", "Lighting"],
+    role: "Level Designer & Technical Artist",
+    year: "2024",
+    status: "SHIPPED",
+    link: "https://github.com/ManjeetJr/island_map_mobile_version",
+    accentColor: "#34d399",
+    gradient: "linear-gradient(135deg, #0a2818 0%, #050508 100%)",
+  },
+  {
+    id: 3,
+    title: "FIRST 2D GAME",
+    subtitle: "2D Platformer · C++",
+    desc: "The first ever game i made  — a 2D game engineered from scratch to master collision detection, physics simulation, and core game loop architecture.",
+    longDesc: "Pure C++ game development exercise. Custom collision resolution, AABB physics, sprite animation state machine, and input buffering system all implemented without engine abstraction.",
+    tech: ["C++", "Game Loops", "Physics", "Collision"],
+    role: "Solo Game Developer",
+    year: "2023-2024",
+    status: "COMPLETE",
+    link: "https://github.com/ManjeetJr/first_2D_game",
+    accentColor: "#7b2fff",
+    gradient: "linear-gradient(135deg, #140a28 0%, #050508 100%)",
+  },
+  {
+    id: 4,
+    title: "OIIA-CAT-X",
+    subtitle: "Web · Interactive",
+    desc: "A creative interactive web experience — fluid animations, responsive architecture, and a user-first interaction model.",
+    longDesc: "Frontend-focused interactive project. Scroll-driven animations, CSS custom properties for theming.",
+    tech: ["HTML", "CSS", "JavaScript", "Animation"],
+    role: "Frontend Developer",
+    year: "2023",
+    status: "LIVE",
+    link: "https://manjeetjr.github.io/OIIA-Cat-x_WebProject/",
+    accentColor: "#ff3c3c",
+    gradient: "linear-gradient(135deg, #200a0a 0%, #050508 100%)",
+  },
+];
+
+export const SKILLS = [
+  { cat: "ENGINE",     items: ["Unreal Engine 5", "Blueprint Visual Scripting", "Niagara FX"] },
+  { cat: "SYSTEMS",    items: ["Gameplay Systems", "Player Movement", "Collision & Physics", "AI Behaviour"] },
+  { cat: "DESIGN",     items: ["Level Design", "3D Modeling", "Game UI/UX", "Performance Optimization"] },
+  { cat: "WEB & DEV",  items: ["React", "JavaScript", "MySQL"] },
+  { cat: "SECURITY",   items: ["Kali Linux", "Digital Forensics"] },
+];
+
+export const SOCIALS = [
+  { label: "GitHub",    href: "https://github.com/ManjeetJr",              mono: "ManjeetJr" },
+  { label: "Instagram", href: "https://www.instagram.com/manjeet__jr",     mono: "@manjeet__jr" },
+  { label: "LinkedIn",  href: "https://www.linkedin.com/",                 mono: "Connect" },
+  { label: "Email",     href: "mailto:manjeet@example.com",                mono: "manjeetdhiman2611@gmail.com" },
+];
+
+export const META = {
+  name:    "Manjeet Dhiman",
+  title:   "Game Developer",
+  // college: "WCEM Nagpur · MSBTE",
+  status:  "Available for project",
+  github:  "https://github.com/ManjeetJr",
+  roles: [
+    "GAME DEVELOPER",
+    "GAMEPLAY PROGRAMMER",
+    "UE5 DEVELOPER ",
+    "UNREAL ENGINE & FRONTEND DEVLOPER",
+    "WORLD BUILDER",
+  ],
+};
