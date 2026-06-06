@@ -9,6 +9,7 @@ import Projects    from './pages/Projects';
 import Contact     from './pages/Contact';
 import './styles/globals.css';
 
+
 function AnimatedRoutes() {
   const location = useLocation();
   return (
