@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Link } from 'react-router-dom';
-import GameplayShowcase from '../components/GameplayShowcase';
+import GameplayShowcase from '../components/GameplayShowcase.jsx';
 import {
   PageWrapper, EyebrowLabel, DisplayHeading,
   BodyText, BtnPrimary, BtnOutline,
